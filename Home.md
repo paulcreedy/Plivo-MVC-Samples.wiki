@@ -4,5 +4,7 @@ The MVC samples for Plivo is written by Software Engineer Paul Creedy as a stand
 
 The project should be considered work in progress as I work through the examples converting them into MVC.
 
+To use this project you will need an paid account with Plivo available here: http://www.plivo.com
+
 Should you wish to contact me I can be reached through my site here: http://www.rcthosting.com
 
